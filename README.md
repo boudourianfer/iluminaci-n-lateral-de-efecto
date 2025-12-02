@@ -1,1 +1,2 @@
 # iluminaci-n-lateral-de-efecto
+Descripción En este retrato las luces se disponen así: un spot a la derecha del sujeto, a la altura de la cara y a unos 90° del eje de la toma; una segunda luz spot de la misma intensidad que la anterior, a la misma altura, pero un poco más retirada para dar un efecto de contraluz; y una luz de aclarado que parte de una pequeña pantalla de iluminación (40 x 40 cm), situada a la izquierda de la cámara formando un ángulo mínimo con el eje de la toma.
