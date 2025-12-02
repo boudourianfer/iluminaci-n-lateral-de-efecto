@@ -1,0 +1,1 @@
+# iluminaci-n-lateral-de-efecto
